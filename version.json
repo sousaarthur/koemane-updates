@@ -1,24 +1,30 @@
 {
-  "latest_version": "1.1.1",
+  "latest_version": "1.1.2",
   "minimum_version": "1.0.0",
   "update_url": "https://voidwell-studio.itch.io/koemane",
   "release_date": "2026-12-05",
   "changelog": [
-    "O corredor rouxinol e as tábuas soltas voltam a ranger",
-    "Cada piso volta a ter o próprio som e barulho",
-    "A Koemane não fica mais presa no alçapão da cozinha",
-    "Ela não captura mais de longe quem está escondida",
-    "Novidades longas do aviso não somem mais",
-    "Ícones das páginas oficiais no menu",
-    "Textos revisados: a Koemane é sempre \"ela\""
+    "Ela não prende mais na escada e na parede do kura",
+    "Menos enroscos na escada principal",
+    "No teto, ela ronda o corredor e fica de tocaia",
+    "O teto agora começa depois da 1ª captura",
+    "Agachada, dá para tentar passar por baixo dela",
+    "Dá para olhar em volta enquanto a Sora desperta",
+    "Correr agora levanta a Sora agachada",
+    "\"Sair do jogo\" agora fica só no menu principal",
+    "Nomes de cômodos não flutuam mais na escada",
+    "Proteção caso ela caia para fora do mapa"
   ],
   "changelog_en": [
-    "The nightingale hall and loose boards creak again",
-    "Each floor has its own sound and noise again",
-    "Koemane no longer gets stuck on the kitchen hatch",
-    "She no longer catches hidden players from far away",
-    "Long update notes no longer disappear",
-    "Official page icons on the menu",
-    "Text fixes: Koemane is always \"she\""
+    "She no longer gets stuck on the kura stairs and wall",
+    "Fewer snags on the main staircase",
+    "On the ceiling, she prowls the hall and lies in wait",
+    "Ceiling walking now starts after the 1st capture",
+    "Crouching, you can try to slip past beneath her",
+    "You can look around while Sora wakes up",
+    "Running now makes a crouching Sora stand up",
+    "\"Quit game\" is now only on the main menu",
+    "Room names no longer float over the stairs",
+    "Safeguard in case she falls off the map"
   ]
 }
