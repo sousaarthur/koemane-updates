@@ -1,14 +1,24 @@
 {
-  "latest_version": "1.1.0",
+  "latest_version": "1.1.1",
   "minimum_version": "1.0.0",
   "update_url": "https://voidwell-studio.itch.io/koemane",
-  "release_date": "2026-11-25",
+  "release_date": "2026-12-05",
   "changelog": [
-    "Aviso de novas versões no menu principal",
-    "Versão exibida no canto do menu"
+    "O corredor rouxinol e as tábuas soltas voltam a ranger",
+    "Cada piso volta a ter o próprio som e barulho",
+    "A Koemane não fica mais presa no alçapão da cozinha",
+    "Ela não captura mais de longe quem está escondida",
+    "Novidades longas do aviso não somem mais",
+    "Ícones das páginas oficiais no menu",
+    "Textos revisados: a Koemane é sempre \"ela\""
   ],
   "changelog_en": [
-    "Update notice on the main menu",
-    "Version shown in the menu corner"
+    "The nightingale hall and loose boards creak again",
+    "Each floor has its own sound and noise again",
+    "Koemane no longer gets stuck on the kitchen hatch",
+    "She no longer catches hidden players from far away",
+    "Long update notes no longer disappear",
+    "Official page icons on the menu",
+    "Text fixes: Koemane is always \"she\""
   ]
 }
