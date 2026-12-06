@@ -1,30 +1,30 @@
 {
-  "latest_version": "1.1.2",
+  "latest_version": "1.1.3",
   "minimum_version": "1.0.0",
   "update_url": "https://voidwell-studio.itch.io/koemane",
   "release_date": "2026-12-05",
   "changelog": [
-    "Ela não prende mais na escada e na parede do kura",
-    "Menos enroscos na escada principal",
-    "No teto, ela ronda o corredor e fica de tocaia",
-    "O teto agora começa depois da 1ª captura",
-    "Agachada, dá para tentar passar por baixo dela",
-    "Dá para olhar em volta enquanto a Sora desperta",
-    "Correr agora levanta a Sora agachada",
-    "\"Sair do jogo\" agora fica só no menu principal",
-    "Nomes de cômodos não flutuam mais na escada",
-    "Proteção caso ela caia para fora do mapa"
+    "A Sora não entra mais na escada principal",
+    "Biombos, capas de palha e barris agora são sólidos",
+    "Capas de palha sem as manchas pretas",
+    "Pilares e batentes não piscam mais",
+    "Errar a caixa-segredo agora é ouvido na casa toda",
+    "Sem fôlego: solte o correr para recuperar",
+    "A alça da lanterna não atravessa mais o pulso",
+    "Lanterna com a madeira visível e manga com tecido",
+    "O papel das lanternas de chão não sai mais rasgado",
+    "No final pelo telhado, ela não atravessa mais o anexo"
   ],
   "changelog_en": [
-    "She no longer gets stuck on the kura stairs and wall",
-    "Fewer snags on the main staircase",
-    "On the ceiling, she prowls the hall and lies in wait",
-    "Ceiling walking now starts after the 1st capture",
-    "Crouching, you can try to slip past beneath her",
-    "You can look around while Sora wakes up",
-    "Running now makes a crouching Sora stand up",
-    "\"Quit game\" is now only on the main menu",
-    "Room names no longer float over the stairs",
-    "Safeguard in case she falls off the map"
+    "Sora no longer clips into the main staircase",
+    "Folding screens, straw capes and barrels are now solid",
+    "Straw capes no longer show black patches",
+    "Pillars and door frames no longer flicker",
+    "A wrong move on the puzzle box is heard house-wide",
+    "Out of breath: let go of run to recover",
+    "The lantern handle no longer clips through her wrist",
+    "Visible lantern wood and a proper fabric sleeve",
+    "Floor lantern paper no longer looks torn",
+    "Rooftop ending: she no longer clips through the annex"
   ]
 }
