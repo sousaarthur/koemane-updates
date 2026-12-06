@@ -1,22 +1,41 @@
 {
-  "latest_version": "1.1.4",
+  "latest_version": "1.2.4",
   "minimum_version": "1.0.0",
   "update_url": "https://voidwell-studio.itch.io/koemane",
   "release_date": "2026-12-06",
   "changelog": [
-    "Com sal no armário, ela desiste e não volta",
-    "Sons de queda sem atraso; itens leves mais altos",
-    "A Sora comenta para que servem corda, vara e outros",
-    "Ela comenta o sino do altar ao entrar no Salão",
-    "A okami também dá dicas do sino do altar",
-    "Agachar e levantar mais suave, com a mão pesando"
+    "Novos idiomas: español, русский e 日本語",
+    "Idioma agora é a primeira opção em Opções",
+    "Menus, dicas, finais e legendas traduzidos",
+    "Revisão dos novos idiomas ainda em andamento",
+    "Textos que ficavam sem tradução foram corrigidos"
   ],
   "changelog_en": [
-    "With salt on a closet, she gives up and stays away",
-    "Drop sounds no longer delayed; light items louder",
-    "Sora comments on what rope, pole and others are for",
-    "She notes the altar bell when entering the dining hall",
-    "The okami now also hints at the altar bell",
-    "Smoother crouching and standing, with the hands sagging"
+    "New languages: español, русский and 日本語",
+    "Language is now the first option in Options",
+    "Menus, hints, endings and subtitles translated",
+    "New languages are still being proofread",
+    "Texts that were left untranslated are fixed"
+  ],
+  "changelog_es": [
+    "Nuevos idiomas: español, русский y 日本語",
+    "El idioma es ahora la primera opción en Opciones",
+    "Menús, pistas, finales y subtítulos traducidos",
+    "Las traducciones nuevas aún se están revisando",
+    "Se corrigieron textos que quedaban sin traducir"
+  ],
+  "changelog_ru": [
+    "Новые языки: español, русский и 日本語",
+    "Язык теперь первый пункт в настройках",
+    "Переведены меню, подсказки, финалы и субтитры",
+    "Новые переводы ещё проверяются",
+    "Исправлены тексты, оставшиеся без перевода"
+  ],
+  "changelog_ja": [
+    "新しい言語:español、русский、日本語",
+    "言語がオプションの先頭になりました",
+    "メニュー、ヒント、エンディング、字幕を翻訳",
+    "新しい翻訳は現在も校正中です",
+    "未翻訳だったテキストを修正"
   ]
 }
