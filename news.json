@@ -1,7 +1,8 @@
 {
   "cards": [
+    {"art": "apoio", "url": "https://buymeacoffee.com/voidwellstudio", "title": "Apoie o estúdio", "title_en": "Support the studio", "title_es": "Apoya al estudio", "title_ru": "Поддержите студию", "title_ja": "スタジオを応援", "title_ko": "스튜디오 후원하기"},
+    {"art": "wiki", "url": "https://voidwell-studio.github.io/koemane-wiki/", "image_url": "https://sousaarthur.github.io/koemane-updates/wiki.jpg", "title": "Conheça a wiki", "title_en": "Read the wiki", "title_es": "Lee la wiki", "title_ru": "Читайте вики", "title_ja": "ウィキを読む", "title_ko": "위키 보기"},
     {"art": "discord", "url": "https://discord.gg/AdDQRgN6Ky", "title": "Entre na comunidade", "title_en": "Join the community", "title_es": "Únete a la comunidad", "title_ru": "Вступайте в сообщество", "title_ja": "コミュニティに参加", "title_ko": "커뮤니티 참여하기"},
-    {"art": "teaser", "url": "https://youtu.be/7XAQEl0LFpk", "title": "Assista ao teaser 2.0", "title_en": "Watch the 2.0 teaser", "title_es": "Mira el teaser 2.0", "title_ru": "Смотрите тизер 2.0", "title_ja": "2.0ティザーを見る", "title_ko": "2.0 티저 보기"},
-    {"art": "apoio", "url": "https://buymeacoffee.com/voidwellstudio", "title": "Apoie o estúdio", "title_en": "Support the studio", "title_es": "Apoya al estudio", "title_ru": "Поддержите студию", "title_ja": "スタジオを応援", "title_ko": "스튜디오 후원하기"}
+    {"art": "teaser", "url": "https://youtu.be/7XAQEl0LFpk", "title": "Assista ao teaser 2.0", "title_en": "Watch the 2.0 teaser", "title_es": "Mira el teaser 2.0", "title_ru": "Смотрите тизер 2.0", "title_ja": "2.0ティザーを見る", "title_ko": "2.0 티저 보기"}
   ]
 }
