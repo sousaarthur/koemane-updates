@@ -1,41 +1,48 @@
 {
-  "latest_version": "1.2.4",
+  "latest_version": "2.0.0",
   "minimum_version": "1.0.0",
   "update_url": "https://voidwell-studio.itch.io/koemane",
-  "release_date": "2026-12-06",
+  "release_date": "2026-12-08",
   "changelog": [
-    "Novos idiomas: español, русский e 日本語",
-    "Idioma agora é a primeira opção em Opções",
-    "Menus, dicas, finais e legendas traduzidos",
-    "Revisão dos novos idiomas ainda em andamento",
-    "Textos que ficavam sem tradução foram corrigidos"
+    "Cinco modos, incluindo Pesadelo e Exploração",
+    "Koemane mais perigosa, boneco de proteção e sal na porta",
+    "30 falas novas, cenas refeitas e seis finais",
+    "20 conquistas",
+    "Novo idioma: coreano (한국어)"
   ],
   "changelog_en": [
-    "New languages: español, русский and 日本語",
-    "Language is now the first option in Options",
-    "Menus, hints, endings and subtitles translated",
-    "New languages are still being proofread",
-    "Texts that were left untranslated are fixed"
+    "Five modes, including Nightmare and Exploration",
+    "A deadlier Koemane, a protection doll and doorway salt",
+    "30 new voice lines, remade scenes and six endings",
+    "20 achievements",
+    "New language: Korean (한국어)"
   ],
   "changelog_es": [
-    "Nuevos idiomas: español, русский y 日本語",
-    "El idioma es ahora la primera opción en Opciones",
-    "Menús, pistas, finales y subtítulos traducidos",
-    "Las traducciones nuevas aún se están revisando",
-    "Se corrigieron textos que quedaban sin traducir"
+    "Cinco modos, incluidos Pesadilla y Exploración",
+    "Koemane más peligrosa, muñeco protector y sal en la puerta",
+    "30 frases nuevas, escenas rehechas y seis finales",
+    "20 logros",
+    "Nuevo idioma: coreano (한국어)"
   ],
   "changelog_ru": [
-    "Новые языки: español, русский и 日本語",
-    "Язык теперь первый пункт в настройках",
-    "Переведены меню, подсказки, финалы и субтитры",
-    "Новые переводы ещё проверяются",
-    "Исправлены тексты, оставшиеся без перевода"
+    "Пять режимов, включая «Кошмар» и «Исследование»",
+    "Коэмане стала опаснее; кукла-оберег и соль в проёме",
+    "30 новых реплик, переделанные сцены и шесть концовок",
+    "20 достижений",
+    "Новый язык: корейский (한국어)"
   ],
   "changelog_ja": [
-    "新しい言語:español、русский、日本語",
-    "言語がオプションの先頭になりました",
-    "メニュー、ヒント、エンディング、字幕を翻訳",
-    "新しい翻訳は現在も校正中です",
-    "未翻訳だったテキストを修正"
+    "「悪夢」「探索」を含む5つのモード",
+    "より危険になったコエマネ、身代わり人形、戸口の塩",
+    "新しい台詞30種、作り直した演出と6つの結末",
+    "実績20種",
+    "新しい言語:韓国語(한국어)"
+  ],
+  "changelog_ko": [
+    "악몽과 탐험을 포함한 다섯 가지 모드",
+    "더 위험해진 코에마네, 대신 부서지는 인형, 문간의 소금",
+    "새 대사 30개, 새로 만든 장면과 여섯 가지 결말",
+    "도전 과제 20개",
+    "새 언어: 한국어"
   ]
 }
