@@ -1,48 +1,42 @@
 {
-  "latest_version": "2.0.0",
+  "latest_version": "2.1.0",
   "minimum_version": "2.0.0",
   "update_url": "https://voidwell-studio.itch.io/koemane",
   "release_date": "2026-12-08",
   "changelog": [
-    "Cinco modos, incluindo Pesadelo e Exploração",
-    "Koemane mais perigosa, boneco de proteção e sal na porta",
-    "30 falas novas, cenas refeitas e seis finais",
-    "20 conquistas",
-    "Novo idioma: coreano (한국어)"
+    "Envie feedback pelo menu",
+    "Opções organizadas em abas, com os controles dentro",
+    "Dá para desligar o aviso de conquista",
+    "Estatísticas anônimas (podem ser desligadas nas Opções)"
   ],
   "changelog_en": [
-    "Five modes, including Nightmare and Exploration",
-    "A deadlier Koemane, a protection doll and doorway salt",
-    "30 new voice lines, remade scenes and six endings",
-    "20 achievements",
-    "New language: Korean (한국어)"
+    "Send feedback from the menu",
+    "Options split into tabs, with the controls inside",
+    "You can turn off the achievement pop-up",
+    "Anonymous statistics (can be turned off in Options)"
   ],
   "changelog_es": [
-    "Cinco modos, incluidos Pesadilla y Exploración",
-    "Koemane más peligrosa, muñeco protector y sal en la puerta",
-    "30 frases nuevas, escenas rehechas y seis finales",
-    "20 logros",
-    "Nuevo idioma: coreano (한국어)"
+    "Envía comentarios desde el menú",
+    "Opciones organizadas en pestañas, con los controles dentro",
+    "Puedes desactivar el aviso de logro",
+    "Estadísticas anónimas (se pueden desactivar en Opciones)"
   ],
   "changelog_ru": [
-    "Пять режимов, включая «Кошмар» и «Исследование»",
-    "Коэмане стала опаснее; кукла-оберег и соль в проёме",
-    "30 новых реплик, переделанные сцены и шесть концовок",
-    "20 достижений",
-    "Новый язык: корейский (한국어)"
+    "Отзывы можно отправить прямо из меню",
+    "Настройки разделены на вкладки, управление теперь там",
+    "Всплывающие достижения можно отключить",
+    "Анонимная статистика (отключается в настройках)"
   ],
   "changelog_ja": [
-    "「悪夢」「探索」を含む5つのモード",
-    "より危険になったコエマネ、身代わり人形、戸口の塩",
-    "新しい台詞30種、作り直した演出と6つの結末",
-    "実績20種",
-    "新しい言語:韓国語(한국어)"
+    "メニューから感想を送信可能に",
+    "オプションをタブ化し、操作説明を追加",
+    "実績の通知をオフに可能",
+    "匿名の統計(オプションでオフにできます)"
   ],
   "changelog_ko": [
-    "악몽과 탐험을 포함한 다섯 가지 모드",
-    "더 위험해진 코에마네, 대신 부서지는 인형, 문간의 소금",
-    "새 대사 30개, 새로 만든 장면과 여섯 가지 결말",
-    "도전 과제 20개",
-    "새 언어: 한국어"
+    "메뉴에서 의견 보내기",
+    "옵션을 탭으로 정리하고 조작법 추가",
+    "도전 과제 알림 끄기 가능",
+    "익명 통계 (옵션에서 끌 수 있음)"
   ]
 }
