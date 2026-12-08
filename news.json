@@ -1,0 +1,7 @@
+{
+  "cards": [
+    {"art": "discord", "url": "https://discord.gg/AdDQRgN6Ky", "title": "Entre na comunidade", "title_en": "Join the community", "title_es": "Únete a la comunidad", "title_ru": "Вступайте в сообщество", "title_ja": "コミュニティに参加"},
+    {"art": "teaser", "url": "https://youtu.be/7XAQEl0LFpk", "title": "Assista ao teaser 2.0", "title_en": "Watch the 2.0 teaser", "title_es": "Mira el teaser 2.0", "title_ru": "Смотрите тизер 2.0", "title_ja": "2.0ティザーを見る"},
+    {"art": "apoio", "url": "https://buymeacoffee.com/voidwellstudio", "title": "Apoie o estúdio", "title_en": "Support the studio", "title_es": "Apoya al estudio", "title_ru": "Поддержите студию", "title_ja": "スタジオを応援"}
+  ]
+}
